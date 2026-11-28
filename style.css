@@ -249,3 +249,8 @@ button.easier {
 }
 button.easier:active { transform: translateY(2px); box-shadow: 0 1px 0 #8a6a1c; }
 #title .diffnote { font-size: 13px; }
+
+/* Web 版のみ：Android アプリ版へのリンク */
+.store { margin: 8px 0 0; font-size: 14px; }
+.store a { color: #8e1712; font-weight: 700; text-decoration: underline; }
+@media (max-height: 420px) { .store { margin-top: 2px; font-size: 12px; } }

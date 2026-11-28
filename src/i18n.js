@@ -4,6 +4,7 @@ const DICT = {
     pageTitle: '流鏑馬 — YABUSAME',
     tagline: '疾走する馬上から、三つの的を射抜け。',
     rotate: '横画面にしてお楽しみください',
+    androidLink: 'Android アプリ版（Google Play）', // @web-only
     easierAd: '広告を見て{d}にチャレンジ', easierWeb: '{d}にチャレンジ', adFailed: '広告を読み込めませんでした。少し待ってからもう一度押してください',
     howto: 'あそびかた・設定', howtoTitle: 'あそびかた',
     privacy: 'プライバシーポリシー', privacyUrl: 'https://techgym.jp/privacy-policy/', adSettings: '広告の設定',
@@ -47,6 +48,7 @@ const DICT = {
     pageTitle: 'YABUSAME — Horseback Archery',
     tagline: 'Loose arrows at three targets from a galloping horse.',
     rotate: 'Please rotate your phone to landscape',
+    androidLink: 'Android app (Google Play)', // @web-only
     easierAd: 'Watch an ad to try {d}', easierWeb: 'Try {d}', adFailed: 'The ad could not be loaded. Please try again in a moment.',
     howto: 'How to Play & Settings', howtoTitle: 'How to Play',
     privacy: 'Privacy Policy', privacyUrl: 'https://techgym.jp/privacy-policy-en/', adSettings: 'Ad settings',

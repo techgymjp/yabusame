@@ -30,6 +30,6 @@ if (app) {
   };
   strip('src/main.js', '@web-only');
   strip('index.html', '@web-only');
-  strip('src/i18n.js', '@web-only');
+  for (const f of fs.readdirSync(path.join(out, 'src/lang'))) strip('src/lang/' + f, '@web-only');
 }
 console.log(`built web assets into www/ (${app ? 'app' : 'web'}, ads: ${mode}, version: ${version})`);

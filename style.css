@@ -254,3 +254,19 @@ button.easier:active { transform: translateY(2px); box-shadow: 0 1px 0 #8a6a1c; 
 .store { margin: 8px 0 0; font-size: 14px; }
 .store a { color: #8e1712; font-weight: 700; text-decoration: underline; }
 @media (max-height: 420px) { .store { margin-top: 2px; font-size: 12px; } }
+
+/* ---------- 多言語 ---------- */
+html, body { font-family: var(--ui-font, "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif); }
+/* 日本語以外では、毛筆体（日本語専用）の代わりにその言語のフォントを使う */
+html:not([lang="ja"]) h2, html:not([lang="ja"]) #message, html:not([lang="ja"]) #message small,
+html:not([lang="ja"]) .pop, html:not([lang="ja"]) .targets .t, html:not([lang="ja"]) #result-rows .r b { font-family: var(--ui-font); }
+/* アラビア語・タイ語は字間を空けると文字のつながりや声調記号が崩れる */
+html[lang="ar"] *, html[lang="th"] * { letter-spacing: 0 !important; }
+html[lang="ar"] .sub, html[lang="th"] .sub { font-size: 14px; }
+.langsel { position: absolute; top: 12px; right: 14px; font-size: 14px; color: #6b5440; display: flex; align-items: center; gap: 4px; }
+html[dir="rtl"] .langsel { right: auto; left: 14px; }
+.langsel select {
+  font: inherit; font-size: 13px; color: #1b1512; background: #fffaf0; border: 1px solid #a88b6a; border-radius: 4px; padding: 3px 4px; max-width: 150px;
+}
+.panel { position: relative; }
+@media (max-height: 420px) { .langsel { top: 6px; right: 8px; } .langsel select { font-size: 12px; padding: 2px; } }

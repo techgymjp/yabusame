@@ -10,7 +10,7 @@ import { createPost, QUALITY } from './post.js';
 import { windUniforms } from './vegetation.js';
 import { HitFX } from './effects.js';
 import { Music } from './music.js';
-import { t as tr, setLang, applyI18n, getLang } from './i18n.js';
+import { t as tr, setLang, applyI18n, getLang, LANGS } from './i18n.js';
 
 const DIFF = {
   easy: {
@@ -986,11 +986,17 @@ $('share-copy')?.addEventListener('click', async () => {
 });
 
 // ---------- 言語 ----------
-document.querySelectorAll('#lang button').forEach(b => b.addEventListener('click', () => {
-  setLang(b.dataset.v);
+// 言語の切替（タイトル画面のプルダウン）
+const langSel = $('lang');
+for (const [code, name] of LANGS) { const o = document.createElement('option'); o.value = code; o.textContent = name; langSel.appendChild(o); }
+langSel.value = getLang();
+function changeLang(code) {
+  langSel.value = code;
+  setLang(code);
   setDiff(G.diffKey);
   document.querySelectorAll('#hud-targets .t').forEach((e, i) => (e.textContent = tr('targetGlyphs')[i]));
-}));
+}
+langSel.addEventListener('change', () => changeLang(langSel.value));
 
 function titleCamera(t) {
   // タイトル画面：馬場入り前の人馬を回り込むカメラ
@@ -1045,6 +1051,7 @@ function frame(now) {
   windUniforms.uWind.value.set(0.5 + G.wind.x * 0.25, 0.2 + G.wind.z * 0.25);
   if (world.clouds) world.clouds.material.uniforms.uTime.value += dt;
   const blur = ['run', 'finish'].includes(G.state) && G.fp ? THREE.MathUtils.clamp((G.speed - 6) / 10, 0, 1) : 0;
+  if (G.noRender) return; // @web-only
   post.render(rdt, blur, G.clock);
   if (LOW) adaptResolution(rdt);
 }
@@ -1101,4 +1108,4 @@ function step(n = 1, dt = 1 / 60) {
     updatePops(dt);
   }
 }
-window.__yabusame = { G, world, camera, horse, rider, sound, music, startRun, newRun, shoot, step, predictImpact }; // @web-only
+window.__yabusame = { G, world, camera, horse, rider, sound, music, startRun, newRun, shoot, step, predictImpact, changeLang, stamp, showResult, tr }; // @web-only

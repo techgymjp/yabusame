@@ -41,5 +41,5 @@ export default {
   points: '分',
   newRecord: '新紀錄！（原為 {b} 分）', firstRecord: '首次紀錄', bestRecord: '最佳紀錄 {b} 分',
   share: '分享', shareX: '分享到 X', copyLink: '複製連結', copied: '已複製',
-  shareText: '流鏑馬：{title} {score} 分（{diff}）{marks} #yabusame',
+  shareText: '流鏑馬：{title} {score} 分（{diff}）{marks} #yabusame #techgym',
 };

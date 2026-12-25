@@ -41,5 +41,5 @@ export default {
   points: 'poin',
   newRecord: 'Rekor baru! (sebelumnya {b} poin)', firstRecord: 'Rekor pertama', bestRecord: 'Rekor {b} poin',
   share: 'Bagikan', shareX: 'Posting ke X', copyLink: 'Salin tautan', copied: 'Tersalin!',
-  shareText: 'Yabusame: {title} {score} poin ({diff}) {marks} #yabusame',
+  shareText: 'Yabusame: {title} {score} poin ({diff}) {marks} #yabusame #techgym',
 };

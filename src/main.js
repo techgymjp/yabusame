@@ -951,8 +951,8 @@ function showResult() {
 }
 
 // ---------- シェア ----------
-// シェアするページ（Web 版・アプリ共通）
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-yabusame/';
+// シェアするページ：Web 版ゲーム（GitHub Pages）。Web 版・アプリ共通
+const SHARE_URL = 'https://techgymjp.github.io/yabusame/';
 const shareUrl = () => SHARE_URL;
 $('share').addEventListener('click', async () => {
   const data = { title: tr('pageTitle'), text: G.shareText, url: shareUrl() };

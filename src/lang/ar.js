@@ -41,5 +41,5 @@ export default {
   points: 'نقطة',
   newRecord: 'رقم قياسي جديد! (السابق {b} نقطة)', firstRecord: 'أول رقم قياسي', bestRecord: 'أفضل نتيجة {b} نقطة',
   share: 'مشاركة', shareX: 'انشر على X', copyLink: 'نسخ الرابط', copied: 'تم النسخ!',
-  shareText: 'يابوساميه: {title} {score} نقطة ({diff}) {marks} #yabusame',
+  shareText: 'يابوساميه: {title} {score} نقطة ({diff}) {marks} #yabusame #techgym',
 };

@@ -41,5 +41,5 @@ export default {
   points: 'điểm',
   newRecord: 'Kỷ lục mới! (trước đó {b} điểm)', firstRecord: 'Kỷ lục đầu tiên', bestRecord: 'Kỷ lục {b} điểm',
   share: 'Chia sẻ', shareX: 'Đăng lên X', copyLink: 'Sao chép liên kết', copied: 'Đã sao chép!',
-  shareText: 'Yabusame: {title} {score} điểm ({diff}) {marks} #yabusame',
+  shareText: 'Yabusame: {title} {score} điểm ({diff}) {marks} #yabusame #techgym',
 };

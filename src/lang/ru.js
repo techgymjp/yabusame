@@ -41,5 +41,5 @@ export default {
   points: 'очк.',
   newRecord: 'Новый рекорд! (было {b} очк.)', firstRecord: 'Первый рекорд', bestRecord: 'Рекорд {b} очк.',
   share: 'Поделиться', shareX: 'Опубликовать в X', copyLink: 'Копировать ссылку', copied: 'Скопировано!',
-  shareText: 'Ябусамэ: {title} {score} очк. ({diff}) {marks} #yabusame',
+  shareText: 'Ябусамэ: {title} {score} очк. ({diff}) {marks} #yabusame #techgym',
 };

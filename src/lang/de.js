@@ -41,5 +41,5 @@ export default {
   points: 'Pkt.',
   newRecord: 'Neuer Rekord! (vorher {b} Pkt.)', firstRecord: 'Erster Rekord', bestRecord: 'Bestwert {b} Pkt.',
   share: 'Teilen', shareX: 'Auf X posten', copyLink: 'Link kopieren', copied: 'Kopiert!',
-  shareText: 'Yabusame: {title} {score} Pkt. ({diff}) {marks} #yabusame',
+  shareText: 'Yabusame: {title} {score} Pkt. ({diff}) {marks} #yabusame #techgym',
 };

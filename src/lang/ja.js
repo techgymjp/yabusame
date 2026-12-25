@@ -41,5 +41,5 @@ export default {
   points: '点',
   newRecord: '新記録！（これまで {b} 点）', firstRecord: '初記録', bestRecord: '最高記録 {b} 点',
   share: 'シェア', shareX: 'X でポスト', copyLink: 'リンクをコピー', copied: 'コピーしました',
-  shareText: '流鏑馬で{title}！ {score}点（{diff}）{marks} #流鏑馬 #yabusame',
+  shareText: '流鏑馬で{title}！ {score}点（{diff}）{marks} #流鏑馬 #yabusame #techgym',
 };

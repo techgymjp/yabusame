@@ -41,5 +41,5 @@ export default {
   points: 'puan',
   newRecord: 'Yeni rekor! (önceki {b} puan)', firstRecord: 'İlk rekor', bestRecord: 'Rekor {b} puan',
   share: 'Paylaş', shareX: 'X’te paylaş', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı!',
-  shareText: 'Yabusame: {title} {score} puan ({diff}) {marks} #yabusame',
+  shareText: 'Yabusame: {title} {score} puan ({diff}) {marks} #yabusame #techgym',
 };

@@ -41,5 +41,5 @@ export default {
   points: '점',
   newRecord: '신기록! (이전 {b}점)', firstRecord: '첫 기록', bestRecord: '최고 기록 {b}점',
   share: '공유', shareX: 'X에 게시', copyLink: '링크 복사', copied: '복사했습니다',
-  shareText: '야부사메에서 {title} {score}점 ({diff}) {marks} #yabusame',
+  shareText: '야부사메에서 {title} {score}점 ({diff}) {marks} #yabusame #techgym',
 };
